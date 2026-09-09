@@ -2,7 +2,7 @@
 
 A relational database that models PC components, their specifications, and their prices across retailers — then uses SQL to check whether a build is compatible and find the best deals.
 
-> Semester project for **CSCI 4560/5560 — Database Management Systems**, Middle Tennessee State University.
+> Semester project for **CSCI 4560 — Database Management Systems**, Middle Tennessee State University.
 
 **Team:** Parth Mistry · Meet Chaudhari
 **Instructor:** Dr. Khem N. Poudel
