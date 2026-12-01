@@ -1,0 +1,14 @@
+services:
+  pcparthub:
+    build: .
+    ports:
+      - "3000:3000"
+    environment:
+      HOST: 0.0.0.0
+      DATABASE_PATH: /app/var/pcparthub.sqlite
+      ALLOWED_ORIGINS: ${ALLOWED_ORIGINS:-}
+    volumes:
+      - pcparthub-data:/app/var
+    restart: unless-stopped
+volumes:
+  pcparthub-data:

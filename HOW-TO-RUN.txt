@@ -1,0 +1,337 @@
+PCPARTHUB - HOW TO RUN ON DIFFERENT SYSTEMS
+Updated: November 23, 2026
+Application version: 2.6.0
+
+This package contains the full website, Node.js backend, SQLite database
+schema, product catalog, prices, photos, tests and GitHub Pages workflow.
+
+CONTENTS
+1. Before you start
+2. Windows
+3. macOS
+4. Linux
+5. Configuration and changing the port
+6. Docker
+7. GitHub Pages and a hosted backend
+8. Updating an existing installation and keeping your builds
+9. Common problems
+10. Useful files and optional commands
+
+
+1. BEFORE YOU START
+
+Download and extract the ENTIRE ZIP into a folder named PCPartHub.
+Do not run the website from inside the ZIP.
+
+The project folder contains package.json, index.html, README.md and
+the server, sql and assets folders. Keep these files together.
+
+The commands below assume PCPartHub is in your Downloads folder.
+If you extract somewhere else, replace the example path with that path.
+
+For the full app, install Node.js 24 LTS. The project requires Node.js 24
+or newer; version 24 is the tested major version.
+Official download: https://nodejs.org/en/download
+
+No npm install is needed. There are no third-party runtime dependencies.
+You do not need MySQL, Python, XAMPP or a separate SQLite installation.
+The server automatically creates its database on the first run.
+
+
+2. WINDOWS
+
+A. Install Node.js 24 using the Windows installer from the official site.
+   Keep the option that adds Node.js to PATH. Reopen your terminal after
+   installing so the new PATH is available.
+
+B. Open Windows Terminal or PowerShell and run these lines separately:
+
+   Set-Location -LiteralPath "$HOME\Downloads\PCPartHub"
+   node --version
+   node server/index.js
+
+   If you prefer Command Prompt, use these lines instead:
+
+   cd /d "%USERPROFILE%\Downloads\PCPartHub"
+   node --version
+   node server/index.js
+
+C. Check that the version starts with v24. or a newer supported major.
+   Wait for: PCPartHub running at http://localhost:3000
+
+D. Open this address in your browser:
+
+   http://localhost:3000
+
+Keep the terminal open while using the website. Press Ctrl+C in that
+terminal to stop the server. Run node server/index.js again from the
+project folder to start it again.
+
+
+3. macOS
+
+A. Install Node.js 24 for your Mac from the official download page.
+   Apple Silicon Macs use ARM64; Intel Macs use x64.
+
+B. Reopen Terminal and run these lines separately:
+
+   cd "$HOME/Downloads/PCPartHub"
+   node --version
+   node server/index.js
+
+C. Open http://localhost:3000 after the server reports that it is running.
+
+Keep Terminal open. Press Ctrl+C to stop the server. Use the same startup
+command from the project folder whenever you want to run it again.
+
+
+4. LINUX
+
+A. Use https://nodejs.org/en/download and select the installation method
+   for your Linux distribution and CPU architecture. Install Node.js 24.
+   A distribution's default nodejs package may be an older major version;
+   check the actual installed version before starting the website.
+
+B. Open a terminal and run these lines separately:
+
+   cd "$HOME/Downloads/PCPartHub"
+   node --version
+   node server/index.js
+
+C. Open http://localhost:3000 after the server reports that it is running.
+
+Keep the terminal open. Press Ctrl+C to stop the server. Run the same
+command from the same folder to restart it.
+
+
+5. CONFIGURATION AND CHANGING THE PORT
+
+The default setup works without a .env file.
+
+To customize it, copy .env.example to .env in the project folder.
+Do this once. Do not overwrite an existing .env when updating.
+
+Windows PowerShell:
+   Copy-Item -LiteralPath .env.example -Destination .env
+
+Windows Command Prompt:
+   copy .env.example .env
+
+macOS or Linux:
+   cp .env.example .env
+
+Open .env in a text editor. Make sure it is named .env, not .env.txt.
+
+PORT=3000
+   The website port. If port 3000 is occupied, change this to PORT=3001,
+   restart the server and open http://localhost:3001 instead.
+
+HOST=127.0.0.1
+   Keeps a direct Node server on this computer by default. For a network
+   or hosted installation, use the host's required bind address, usually
+   0.0.0.0. localhost on a different device refers to that other device.
+
+DATABASE_PATH=./var/pcparthub.sqlite
+   Database location. Keep this on writable, persistent storage.
+
+ALLOWED_ORIGINS=
+   Leave empty for the normal local setup. For a separately hosted
+   frontend, enter its exact origin, such as https://YOUR_USERNAME.github.io.
+   Do not include a repository path or a trailing slash. The supplied
+   .env.example contains a placeholder you can replace or clear.
+
+Restart the server after editing .env. Environment variables already set
+in your terminal take precedence over values in the file.
+
+
+6. DOCKER - OPTIONAL ALTERNATIVE
+
+Install Docker using https://docs.docker.com/get-started/get-docker/.
+On Windows or macOS, start Docker Desktop. On Linux, use Docker Engine
+with the Compose plugin, or Docker Desktop, as appropriate.
+
+Open a terminal in the extracted project folder and run:
+
+   docker compose up --build -d
+
+Open http://localhost:3000 in your browser.
+Docker supplies Node.js inside the container; a local Node installation
+is unnecessary when using this option.
+
+View server messages:
+   docker compose logs -f
+
+Stop the containers while retaining the database volume:
+   docker compose down
+
+Restart containers that have already been built:
+   docker compose up -d
+
+The pcparthub-data volume holds the Docker database. Do not use
+docker compose down -v if you need to retain that data. The Docker
+database is separate from a database created by running Node directly.
+
+The supplied compose.yaml publishes port 3000 on the host. To restrict
+access to this computer, change its port mapping from "3000:3000" to
+"127.0.0.1:3000:3000". If port 3000 is busy, use "3001:3000" and open
+http://localhost:3001; the container's internal port remains 3000.
+
+Docker instructions are provided, but Docker was not run during this
+release's verification.
+
+
+7. GITHUB PAGES AND A HOSTED BACKEND
+
+GitHub Pages publishes the FRONTEND. It cannot run the Node.js server
+or SQLite database. The frontend can use its bundled catalog and save
+builds on the visitor's device without a backend.
+
+To publish the frontend:
+
+1. Create a GitHub repository using a branch named main.
+2. Upload the EXTRACTED project files, not the ZIP itself. package.json
+   and index.html should be in the repository root.
+3. Include .github/workflows/pages.yml, .node-version, .nojekyll,
+   images.js, shops.js, photo.css, interface.css and the entire assets folder.
+   Files or folders starting with a dot may be hidden by your computer.
+4. Do not upload .env, var/, database files or node_modules/.
+5. In the repository, open Settings > Pages and select GitHub Actions.
+6. Push to main, or run Test and deploy GitHub Pages from Actions.
+7. Open the website URL shown by the completed deployment.
+
+If your branch has another name, update the branch in pages.yml.
+The included workflow runs tests, builds the public frontend and deploys
+it. A typical project URL is:
+   https://YOUR_USERNAME.github.io/YOUR_REPOSITORY/
+
+To load backend product and price updates for that frontend:
+
+1. Choose a host supporting Node.js 24 and persistent writable storage,
+   or deploy the included Docker setup with persistent storage.
+2. Start the app with node server/index.js.
+3. Set HOST=0.0.0.0, use the port required by the host, and put
+   DATABASE_PATH on persistent storage. Use one app instance per SQLite
+   file. Configure HTTPS on the public backend.
+4. Set ALLOWED_ORIGINS to the frontend's exact origin, for example
+   https://YOUR_USERNAME.github.io, without its repository path.
+5. Edit config.js so apiBaseUrl contains your HTTPS backend origin:
+
+   globalThis.PC_CONFIG = {
+     apiBaseUrl: 'https://YOUR_BACKEND_DOMAIN'
+   };
+
+6. Redeploy the frontend after changing config.js. Do not append /api
+   to apiBaseUrl. This value is a public URL, not a secret.
+
+The database is created automatically. No SQL import step is needed.
+More hosting details are in README.md.
+Official Pages workflow guide:
+https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages
+
+
+8. UPDATING AN EXISTING INSTALLATION AND KEEPING YOUR BUILDS
+
+1. Export your current list using Export parts list in the PC builder.
+2. Stop your running Node server with Ctrl+C.
+3. Back up your existing project folder, including var/, .env and any
+   customized config.js. Keep the whole var/ folder together, including
+   any SQLite -wal and -shm files. Copy database files only after stopping
+   the old server.
+4. Extract the new ZIP into a separate project folder.
+5. Copy the old var/ folder and .env into the new project. Reapply any
+   customized backend URL in config.js. Keep your original backup.
+6. Open a terminal in the new folder and run node server/index.js.
+   Startup merges the new catalog while retaining existing builds.
+
+Continue using the same browser/profile and website address to keep the
+current draft and watchlist. Export/import JSON files to move a parts list
+between devices. Previous saved-build records are kept for compatibility;
+the website no longer exposes a saved-build or workspace interface.
+
+The downloadable source archive intentionally excludes your private
+database, personal builds, .env and runtime logs. A fresh installation
+creates a fresh database using the included catalog and schema.
+
+
+9. COMMON PROBLEMS
+
+"node is not recognized" or "command not found"
+   Install Node.js 24, reopen the terminal and run node --version.
+
+Old Node version, missing SQLite support or loadEnvFile errors
+   Make sure the terminal is selecting Node.js 24 LTS or a newer
+   supported major, rather than another older Node installation.
+
+"Cannot find module ... server/index.js"
+   You are probably in the wrong folder. Open the extracted folder that
+   contains package.json and server/. Run from there, not from inside
+   the server folder or from inside the ZIP.
+
+"EADDRINUSE" or port 3000 already in use
+   Stop the previous app instance, or set PORT=3001 in .env, restart the
+   server and open http://localhost:3001.
+
+"EACCES", "EPERM" or a read-only database
+   Use a project folder your user can write to. Extract into your own
+   Downloads or Documents folder, or choose a writable DATABASE_PATH.
+
+Browser says the site cannot be reached
+   Keep the server terminal open. Check its error messages and use the
+   port shown by the server. Opening index.html alone does not start
+   the backend or database.
+
+PowerShell says npm.ps1 cannot be loaded
+   Use node server/index.js directly. You do not need to change the
+   PowerShell execution policy to run this website.
+
+Photos are missing
+   Extract all files, including assets/products/, images.js and photo.css.
+
+My current parts list seems missing
+   Use the same browser/profile and website address. localhost and
+   127.0.0.1 have separate browser storage. Use Import build to restore
+   a JSON export.
+
+To check a running full backend, visit:
+   http://localhost:3000/api/health
+
+Adjust the port if changed. A healthy server returns JSON with "ok": true.
+
+
+10. USEFUL FILES AND OPTIONAL COMMANDS
+
+README.md             Full features, setup, hosting and maintenance guide.
+START-HERE.md         Short startup summary.
+HOW-TO-RUN.txt        This plain-text guide.
+PARTS-LIST.md         All 143 component models and specification sources.
+PRICE-SOURCES.md      Retailer price sources and availability notes.
+PRODUCT-LINKS.csv     All 143 products, price check dates and shopping links.
+BUNDLE-SOURCES.md     Micro Center prices and direct bundle links.
+RETAILER-PRICES.csv   Dated price list for spreadsheet programs.
+IMAGE-SOURCES.md      Product photo sources and credits.
+server/              Backend and price/catalog import tools.
+sql/schema.sql       Database table definitions, applied automatically.
+tests/               Automated checks.
+.github/workflows/   GitHub Pages deployment workflow.
+
+Optional commands, run from the project root after installing Node.js:
+
+   npm test
+   node tools/build.js
+   node tools/preview.js
+
+npm test runs the automated checks. node tools/build.js copies only
+public frontend files into dist/ for static hosting. node tools/preview.js
+serves a static frontend preview; use the address it prints. It does not
+run the backend. Your current parts list still stays on this device.
+
+For the complete application, the normal command remains:
+   node server/index.js
+
+This release was verified on Windows with Node.js 24, including automated
+tests and desktop/phone browser checks. macOS and Linux instructions use
+the same application entry point; those operating systems were not run
+in this Windows development environment.
+
+Prices are dated observations, not a guaranteed live retailer feed.
+Check each retailer's current checkout price and inventory before buying.

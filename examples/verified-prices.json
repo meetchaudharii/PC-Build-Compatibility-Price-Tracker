@@ -1,0 +1,23 @@
+{
+  "prices": [
+    {
+      "componentId": "zotac5070",
+      "retailerId": "zotac",
+      "priceCents": 89999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.zotacstore.com/us/geforce-rtx-5070-solid-oc",
+      "scope": "U.S. online store",
+      "availability": "Check retailer"
+    }
+  ],
+  "bundles": [
+    {
+      "id": "mc270",
+      "parts": {"cpu":"270k","motherboard":"z890-eagle","ram":"ripjaws32"},
+      "priceCents": 62999,
+      "regularCents": 98997,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007547/intel-core-ultra-7-270k-plus,-gigabyte-z890-eagle-wifi7-plus-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle"
+    }
+  ]
+}

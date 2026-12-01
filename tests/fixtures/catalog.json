@@ -1,0 +1,1286 @@
+{
+  "meta": {
+    "version": 2,
+    "mode": "snapshot",
+    "snapshot": "2026-10-09",
+    "currency": "USD",
+    "description": "Curated real products and source-linked U.S. advertised price observations. Stock is not monitored."
+  },
+  "categories": [
+    {
+      "id": "cpu",
+      "name": "CPU",
+      "label": "Processor"
+    },
+    {
+      "id": "motherboard",
+      "name": "Motherboard",
+      "label": "Motherboard"
+    },
+    {
+      "id": "gpu",
+      "name": "GPU",
+      "label": "Graphics card"
+    },
+    {
+      "id": "ram",
+      "name": "RAM",
+      "label": "Memory"
+    },
+    {
+      "id": "storage",
+      "name": "Storage",
+      "label": "SSD storage"
+    },
+    {
+      "id": "cooler",
+      "name": "Cooler",
+      "label": "CPU cooler"
+    },
+    {
+      "id": "psu",
+      "name": "PSU",
+      "label": "Power supply"
+    },
+    {
+      "id": "case",
+      "name": "Case",
+      "label": "PC case"
+    }
+  ],
+  "parts": [
+    {
+      "id": "5600x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 5 5600X",
+      "releaseYear": 2020,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "tdp": 65,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/972/amd-launches-amd-ryzen-5000-series-desktop-processors-the-fastest-gaming-cpus-in-the-world",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "5800x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 7 5800X",
+      "releaseYear": 2020,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "tdp": 105,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/972/amd-launches-amd-ryzen-5000-series-desktop-processors-the-fastest-gaming-cpus-in-the-world",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "5900x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 9 5900X",
+      "releaseYear": 2020,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM4",
+        "cores": 12,
+        "threads": 24,
+        "tdp": 105,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/972/amd-launches-amd-ryzen-5000-series-desktop-processors-the-fastest-gaming-cpus-in-the-world",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "5950x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 9 5950X",
+      "releaseYear": 2020,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM4",
+        "cores": 16,
+        "threads": 32,
+        "tdp": 105,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/972/amd-launches-amd-ryzen-5000-series-desktop-processors-the-fastest-gaming-cpus-in-the-world",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "5600",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 5 5600",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM4",
+        "cores": 6,
+        "threads": 12,
+        "tdp": 65,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "5700x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 7 5700X",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "tdp": 65,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "5800x3d",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 7 5800X3D",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM4",
+        "cores": 8,
+        "threads": 16,
+        "tdp": 105,
+        "memoryTypes": [
+          "DDR4"
+        ],
+        "x3d": true
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2022-3-15-amd-launches-the-ultimate-gaming-processor-brings.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "7600x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 5 7600X",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "tdp": 105,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2022-8-29-amd-launches-ryzen-7000-series-desktop-processors-.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "7700x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 7 7700X",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "tdp": 105,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2022-8-29-amd-launches-ryzen-7000-series-desktop-processors-.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "7900x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 9 7900X",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 12,
+        "threads": 24,
+        "tdp": 170,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2022-8-29-amd-launches-ryzen-7000-series-desktop-processors-.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "7950x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 9 7950X",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 16,
+        "threads": 32,
+        "tdp": 170,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2022-8-29-amd-launches-ryzen-7000-series-desktop-processors-.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "9600x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 5 9600X",
+      "releaseYear": 2024,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 6,
+        "threads": 12,
+        "tdp": 65,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "9700x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 7 9700X",
+      "releaseYear": 2024,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "tdp": 65,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "9900x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 9 9900X",
+      "releaseYear": 2024,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 12,
+        "threads": 24,
+        "tdp": 120,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "9950x",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 9 9950X",
+      "releaseYear": 2024,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 16,
+        "threads": 32,
+        "tdp": 170,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": false
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2024-6-2-amd-unveils-next-gen-zen-5-ryzen-processors-to-p.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "7800x3d",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 7 7800X3D",
+      "releaseYear": 2023,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "tdp": 120,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": true
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2023-1-4-amd-extends-its-leadership-with-the-introduction-o.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "9800x3d",
+      "category": "cpu",
+      "brand": "AMD",
+      "model": "Ryzen 7 9800X3D",
+      "releaseYear": 2024,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "cores": 8,
+        "threads": 16,
+        "tdp": 120,
+        "memoryTypes": [
+          "DDR5"
+        ],
+        "x3d": true
+      },
+      "sourceUrl": "https://www.amd.com/en/newsroom/press-releases/2024-10-31-the-gaming-legend-continues--amd-introduces-next-.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "12400",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "Core i5-12400",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 6,
+        "threads": 12,
+        "tdp": 65,
+        "maxPower": 117,
+        "memoryTypes": [
+          "DDR4",
+          "DDR5"
+        ]
+      },
+      "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/134586/intel-core-i512400-processor-18m-cache-up-to-4-40-ghz/specifications.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "14600k",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "Core i5-14600K",
+      "releaseYear": 2023,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "LGA1700",
+        "cores": 14,
+        "threads": 20,
+        "tdp": 125,
+        "maxPower": 181,
+        "memoryTypes": [
+          "DDR4",
+          "DDR5"
+        ]
+      },
+      "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/236799/intel-core-i5-processor-14600k-24m-cache-up-to-5-30-ghz/specifications.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "250k",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "Core Ultra 5 250K Plus",
+      "releaseYear": 2026,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "LGA1851",
+        "cores": 18,
+        "threads": 18,
+        "tdp": 125,
+        "maxPower": 159,
+        "memoryTypes": [
+          "DDR5"
+        ]
+      },
+      "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/245694/intel-core-ultra-5-processor-250k-plus-30m-cache-up-to-5-30-ghz/specifications.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "270k",
+      "category": "cpu",
+      "brand": "Intel",
+      "model": "Core Ultra 7 270K Plus",
+      "releaseYear": 2026,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "LGA1851",
+        "cores": 24,
+        "threads": 24,
+        "tdp": 125,
+        "maxPower": 250,
+        "memoryTypes": [
+          "DDR5"
+        ]
+      },
+      "sourceUrl": "https://www.intel.com/content/www/us/en/products/sku/245692/intel-core-ultra-7-processor-270k-plus-36m-cache-up-to-5-50-ghz/specifications.html",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "b650e-max",
+      "category": "motherboard",
+      "brand": "ASUS",
+      "model": "B650E MAX GAMING WIFI",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "formFactor": "ATX",
+        "maxMemory": 256,
+        "m2": 3,
+        "pcie": true
+      },
+      "sourceUrl": "https://www.asus.com/uk/motherboards-components/motherboards/others/b650e-max-gaming-wifi/techspec/",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "b650-x-v2",
+      "category": "motherboard",
+      "brand": "Gigabyte",
+      "model": "B650 GAMING X AX V2",
+      "releaseYear": 2024,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "formFactor": "ATX",
+        "maxMemory": 256,
+        "m2": 3,
+        "pcie": true
+      },
+      "sourceUrl": "https://www.gigabyte.com/us/Motherboard/B650-GAMING-X-AX-V2-rev-10-11-12/sp",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "b850-pro",
+      "category": "motherboard",
+      "brand": "MSI",
+      "model": "B850 GAMING PRO WIFI6E",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM5",
+        "memoryType": "DDR5",
+        "formFactor": "ATX",
+        "maxMemory": 256,
+        "m2": 2,
+        "pcie": true
+      },
+      "sourceUrl": "https://www.msi.com/Motherboard/B850-GAMING-PRO-WIFI6E/Specification",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "b860-ds3h",
+      "category": "motherboard",
+      "brand": "Gigabyte",
+      "model": "B860 DS3H WIFI6E",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "LGA1851",
+        "memoryType": "DDR5",
+        "formFactor": "ATX",
+        "maxMemory": 256,
+        "m2": 2,
+        "pcie": true
+      },
+      "sourceUrl": "https://download.gigabyte.com/FileList/Manual/mb_manual_b860-ds3h-wifi6e_1301_e.pdf",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "z890-eagle",
+      "category": "motherboard",
+      "brand": "Gigabyte",
+      "model": "Z890 EAGLE WIFI7 PLUS",
+      "releaseYear": 2026,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "LGA1851",
+        "memoryType": "DDR5",
+        "formFactor": "ATX",
+        "maxMemory": 256,
+        "m2": 4,
+        "pcie": true
+      },
+      "sourceUrl": "https://www.gigabyte.com/sg/Motherboard/Z890-EAGLE-WIFI7-PLUS/sp",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "b550-vdh",
+      "category": "motherboard",
+      "brand": "MSI",
+      "model": "B550M PRO-VDH WIFI",
+      "releaseYear": 2020,
+      "releasePrecision": "year",
+      "specs": {
+        "socket": "AM4",
+        "memoryType": "DDR4",
+        "formFactor": "Micro-ATX",
+        "maxMemory": 128,
+        "m2": 2,
+        "pcie": true
+      },
+      "sourceUrl": "https://storage-asset.msi.com/datasheet/original/mb/global/B550M-PRO-VDH-WIFI.pdf",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "flare32",
+      "category": "ram",
+      "brand": "G.Skill",
+      "model": "Flare X5 32GB DDR5-6000 · MC SKU 440792",
+      "releaseYear": 2022,
+      "releasePrecision": "family-year",
+      "specs": {
+        "memoryType": "DDR5",
+        "capacity": 32,
+        "speed": 6000,
+        "modules": 2
+      },
+      "sourceUrl": "https://www.microcenter.com/product/5007508",
+      "checkedAt": "2026-10-09",
+      "releaseSourceUrl": "https://www.gskill.com/community/1502239313/1661825099/G.SKILL-Announces-Trident-Z5-Neo-Flare-X5-Series-DDR5-Memory-Designed-for-AMD-Ryzen-7000-Series-Processors"
+    },
+    {
+      "id": "vengeance32",
+      "category": "ram",
+      "brand": "Corsair",
+      "model": "VENGEANCE 32GB DDR5-6000 CL38",
+      "releaseYear": 2021,
+      "releasePrecision": "family-year",
+      "specs": {
+        "memoryType": "DDR5",
+        "capacity": 32,
+        "speed": 6000,
+        "modules": 2
+      },
+      "sourceUrl": "https://www.microcenter.com/product/5007670",
+      "checkedAt": "2026-10-09",
+      "mpn": "CMK32GX5M2B6000Z38",
+      "releaseSourceUrl": "https://www.corsair.com/newsroom/press-release/introducing-corsair-ddr5-memory"
+    },
+    {
+      "id": "ripjaws32",
+      "category": "ram",
+      "brand": "G.Skill",
+      "model": "Ripjaws S5 32GB DDR5-6000 CL36",
+      "releaseYear": 2021,
+      "releasePrecision": "family-year",
+      "specs": {
+        "memoryType": "DDR5",
+        "capacity": 32,
+        "speed": 6000,
+        "modules": 2
+      },
+      "sourceUrl": "https://www.microcenter.com/product/5007546",
+      "checkedAt": "2026-10-09",
+      "mpn": "F5-6000J3636F16GX2-RS5K"
+    },
+    {
+      "id": "fury16",
+      "category": "ram",
+      "brand": "Kingston",
+      "model": "FURY Beast 16GB DDR4-3200",
+      "releaseYear": 2021,
+      "releasePrecision": "family-year",
+      "specs": {
+        "memoryType": "DDR4",
+        "capacity": 16,
+        "speed": 3200,
+        "modules": 2
+      },
+      "sourceUrl": "https://www.kingston.com/datasheets/KF432C16BBK2_16.pdf",
+      "checkedAt": "2026-10-09",
+      "mpn": "KF432C16BBK2/16",
+      "releaseSourceUrl": "https://www.kingston.com/en/company/press/article/63723"
+    },
+    {
+      "id": "fury32",
+      "category": "ram",
+      "brand": "Kingston",
+      "model": "FURY Beast 32GB DDR4-3200",
+      "releaseYear": 2021,
+      "releasePrecision": "family-year",
+      "specs": {
+        "memoryType": "DDR4",
+        "capacity": 32,
+        "speed": 3200,
+        "modules": 2
+      },
+      "sourceUrl": "https://www.kingston.com/datasheets/KF432C16BBK2_32.pdf",
+      "checkedAt": "2026-10-09",
+      "mpn": "KF432C16BBK2/32",
+      "releaseSourceUrl": "https://www.kingston.com/en/company/press/article/63723"
+    },
+    {
+      "id": "zotac5070",
+      "category": "gpu",
+      "brand": "Zotac",
+      "model": "GeForce RTX 5070 SOLID OC 12GB",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "vram": 12,
+        "length": 304.4,
+        "tdp": 250,
+        "recommendedPsu": 650,
+        "connector": "12V-2x6"
+      },
+      "sourceUrl": "https://www.zotacstore.com/us/geforce-rtx-5070-solid-oc",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "zotac5070ti",
+      "category": "gpu",
+      "brand": "Zotac",
+      "model": "GeForce RTX 5070 Ti SOLID SFF OC 16GB",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "vram": 16,
+        "length": 304.4,
+        "tdp": 300,
+        "recommendedPsu": 750,
+        "connector": "12V-2x6"
+      },
+      "sourceUrl": "https://www.zotac.com/download/mediadrivers/External/GraphicsCard/5070Ti/Brochure/ZT-B50710J3-10P-brochure.pdf",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "asus4060",
+      "category": "gpu",
+      "brand": "ASUS",
+      "model": "Dual GeForce RTX 4060 OC 8GB",
+      "releaseYear": 2023,
+      "releasePrecision": "year",
+      "specs": {
+        "vram": 8,
+        "length": 227.2,
+        "tdp": 115,
+        "recommendedPsu": 550,
+        "connector": "8-pin"
+      },
+      "sourceUrl": "https://www.asus.com/eg-en/motherboards-components/graphics-cards/dual/dual-rtx4060-o8g/techspec/",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "asus5070",
+      "category": "gpu",
+      "brand": "ASUS",
+      "model": "Dual GeForce RTX 5070 OC 12GB",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "vram": 12,
+        "length": 249,
+        "tdp": 250,
+        "recommendedPsu": 750,
+        "connector": "16-pin"
+      },
+      "sourceUrl": "https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx5070-o12g/techspec/",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "pulse7800",
+      "category": "gpu",
+      "brand": "Sapphire",
+      "model": "PULSE Radeon RX 7800 XT 16GB",
+      "releaseYear": 2023,
+      "releasePrecision": "year",
+      "specs": {
+        "vram": 16,
+        "length": 280,
+        "tdp": 266,
+        "recommendedPsu": 700,
+        "connector": "2 × 8-pin"
+      },
+      "sourceUrl": "https://www.sapphiretech.com/en/consumer/pulse-radeon-rx-7800-xt-16g-gddr6",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "klevv1",
+      "category": "storage",
+      "brand": "KLEVV",
+      "model": "CRAS C925G 1TB",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "capacity": 1000,
+        "interface": "NVMe M.2",
+        "size": 2280,
+        "pcieGen": 4
+      },
+      "sourceUrl": "https://www.klevv.com/ken/products_details/ssd/Klevv_CRAS_C925G",
+      "checkedAt": "2026-10-09",
+      "releaseSourceUrl": "https://www.klevv.com/ken/news/press_view?idx=346"
+    },
+    {
+      "id": "990pro1",
+      "category": "storage",
+      "brand": "Samsung",
+      "model": "990 PRO 1TB",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "capacity": 1000,
+        "interface": "NVMe M.2",
+        "size": 2280,
+        "pcieGen": 4
+      },
+      "sourceUrl": "https://news.samsung.com/global/samsung-electronics-unveils-high-performance-990-pro-ssd-optimized-for-gaming-and-creative-applications",
+      "checkedAt": "2026-10-09",
+      "mpn": "MZ-V9P1T0B/AM"
+    },
+    {
+      "id": "990pro2",
+      "category": "storage",
+      "brand": "Samsung",
+      "model": "990 PRO 2TB",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "capacity": 2000,
+        "interface": "NVMe M.2",
+        "size": 2280,
+        "pcieGen": 4
+      },
+      "sourceUrl": "https://news.samsung.com/global/samsung-electronics-unveils-high-performance-990-pro-ssd-optimized-for-gaming-and-creative-applications",
+      "checkedAt": "2026-10-09",
+      "mpn": "MZ-V9P2T0B/AM"
+    },
+    {
+      "id": "970plus1",
+      "category": "storage",
+      "brand": "Samsung",
+      "model": "970 EVO Plus 1TB",
+      "releaseYear": 2019,
+      "releasePrecision": "year",
+      "specs": {
+        "capacity": 1000,
+        "interface": "NVMe M.2",
+        "size": 2280,
+        "pcieGen": 3
+      },
+      "sourceUrl": "https://download.semiconductor.samsung.com/resources/data-sheet/Samsung_NVMe_SSD_970_EVO_Plus_Data_Sheet_Rev.3.0_10129514051212.pdf",
+      "checkedAt": "2026-10-09",
+      "mpn": "MZ-V7S1T0B/AM"
+    },
+    {
+      "id": "century850",
+      "category": "psu",
+      "brand": "Montech",
+      "model": "CENTURY II 850W Gold",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "wattage": 850,
+        "efficiency": "Gold",
+        "formFactor": "ATX",
+        "native16pin": true
+      },
+      "sourceUrl": "https://www.microcenter.com/product/704890",
+      "checkedAt": "2026-10-09",
+      "releaseSourceUrl": "https://www.montechpc.com/news-century-ii"
+    },
+    {
+      "id": "gt850",
+      "category": "psu",
+      "brand": "Thermaltake",
+      "model": "Toughpower GT 850W Gold · ATX 3.1",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "wattage": 850,
+        "efficiency": "Gold",
+        "formFactor": "ATX",
+        "native16pin": true
+      },
+      "sourceUrl": "https://www.microcenter.com/product/704875",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "frame4000",
+      "category": "case",
+      "brand": "Corsair",
+      "model": "FRAME 4000D RS ARGB · Black",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "formFactors": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 430,
+        "maxCoolerHeight": 170,
+        "psuFormFactors": [
+          "ATX"
+        ]
+      },
+      "sourceUrl": "https://www.corsair.com/us/en/p/pc-cases/cc-9011296-ww/frame-4000d-rs-argb-modular-mid-tower-pc-case-cc-9011296-ww",
+      "checkedAt": "2026-10-09",
+      "mpn": "CC-9011296-WW"
+    },
+    {
+      "id": "4000air",
+      "category": "case",
+      "brand": "Corsair",
+      "model": "4000D AIRFLOW · Black",
+      "releaseYear": 2020,
+      "releasePrecision": "year",
+      "specs": {
+        "formFactors": [
+          "ATX",
+          "Micro-ATX",
+          "Mini-ITX"
+        ],
+        "maxGpuLength": 360,
+        "maxCoolerHeight": 170,
+        "psuFormFactors": [
+          "ATX"
+        ]
+      },
+      "sourceUrl": "https://assets.corsair.com/image/upload/v1684779868/corsairmedia/sys_master/productcontent/WW_4000D_4000D_Airflow_QSG_AB.pdf",
+      "checkedAt": "2026-10-09",
+      "mpn": "CC-9011200-WW",
+      "releaseSourceUrl": "https://ir.corsair.com/node/6536/pdf"
+    },
+    {
+      "id": "pure3",
+      "category": "cooler",
+      "brand": "be quiet!",
+      "model": "PURE ROCK 3 · Black",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "height": 154,
+        "sockets": [
+          "AM4",
+          "AM5",
+          "LGA1700",
+          "LGA1851"
+        ],
+        "coolingType": "Air",
+        "ratedTdp": 190
+      },
+      "sourceUrl": "https://www.bequiet.com/en/cpucooler/5591",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "purepro3",
+      "category": "cooler",
+      "brand": "be quiet!",
+      "model": "PURE ROCK PRO 3 · Silver",
+      "releaseYear": 2025,
+      "releasePrecision": "year",
+      "specs": {
+        "height": 155,
+        "sockets": [
+          "AM4",
+          "AM5",
+          "LGA1700",
+          "LGA1851"
+        ],
+        "coolingType": "Air",
+        "ratedTdp": 250
+      },
+      "sourceUrl": "https://www.bequiet.com/en/cpucooler/5599",
+      "checkedAt": "2026-10-09"
+    },
+    {
+      "id": "pa120",
+      "category": "cooler",
+      "brand": "Thermalright",
+      "model": "Peerless Assassin 120 SE",
+      "releaseYear": 2022,
+      "releasePrecision": "year",
+      "specs": {
+        "height": 155,
+        "sockets": [
+          "AM4",
+          "AM5",
+          "LGA1700",
+          "LGA1851"
+        ],
+        "coolingType": "Air"
+      },
+      "sourceUrl": "https://www.thermalright.com/product/peerless-assassin-120-se/",
+      "checkedAt": "2026-10-09"
+    }
+  ],
+  "retailers": [
+    {
+      "id": "microcenter",
+      "name": "Micro Center",
+      "url": "https://www.microcenter.com"
+    },
+    {
+      "id": "zotac",
+      "name": "ZOTAC U.S. Store",
+      "url": "https://www.zotacstore.com/us"
+    }
+  ],
+  "priceHistory": [
+    {
+      "componentId": "7800x3d",
+      "retailerId": "microcenter",
+      "priceCents": 32999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007508/amd-ryzen-7-7800x3d,-asus-b650e-max-gaming-wifi-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "b650e-max",
+      "retailerId": "microcenter",
+      "priceCents": 14999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007508/amd-ryzen-7-7800x3d,-asus-b650e-max-gaming-wifi-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "flare32",
+      "retailerId": "microcenter",
+      "priceCents": 46999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007508/amd-ryzen-7-7800x3d,-asus-b650e-max-gaming-wifi-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "9700x",
+      "retailerId": "microcenter",
+      "priceCents": 28999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007670/amd-ryzen-7-9700x,-gigabyte-b650-gaming-x-ax-v2-am5,-corsair-vengeance-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "b650-x-v2",
+      "retailerId": "microcenter",
+      "priceCents": 19999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007670/amd-ryzen-7-9700x,-gigabyte-b650-gaming-x-ax-v2-am5,-corsair-vengeance-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "vengeance32",
+      "retailerId": "microcenter",
+      "priceCents": 43999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007670/amd-ryzen-7-9700x,-gigabyte-b650-gaming-x-ax-v2-am5,-corsair-vengeance-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "9800x3d",
+      "retailerId": "microcenter",
+      "priceCents": 39999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007509/amd-ryzen-7-9800x3d,-msi-b850-gaming-pro-wifi6e-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "b850-pro",
+      "retailerId": "microcenter",
+      "priceCents": 18999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007509/amd-ryzen-7-9800x3d,-msi-b850-gaming-pro-wifi6e-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "250k",
+      "retailerId": "microcenter",
+      "priceCents": 19999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007546/intel-core-ultra-5-250k-plus,-gigabyte-b860-ds3h-wifi6e-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "b860-ds3h",
+      "retailerId": "microcenter",
+      "priceCents": 15999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007546/intel-core-ultra-5-250k-plus,-gigabyte-b860-ds3h-wifi6e-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "ripjaws32",
+      "retailerId": "microcenter",
+      "priceCents": 46999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007546/intel-core-ultra-5-250k-plus,-gigabyte-b860-ds3h-wifi6e-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "270k",
+      "retailerId": "microcenter",
+      "priceCents": 27999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007547/intel-core-ultra-7-270k-plus,-gigabyte-z890-eagle-wifi7-plus-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "z890-eagle",
+      "retailerId": "microcenter",
+      "priceCents": 23999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/5007547/intel-core-ultra-7-270k-plus,-gigabyte-z890-eagle-wifi7-plus-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "scope": "USA bundle-page separate-part price",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "zotac5070",
+      "retailerId": "zotac",
+      "priceCents": 89999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.zotacstore.com/us/geforce-rtx-5070-solid-oc",
+      "scope": "U.S. online store",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "zotac5070ti",
+      "retailerId": "microcenter",
+      "priceCents": 144999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/706503",
+      "scope": "USA advertisement",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "zotac5070ti",
+      "retailerId": "zotac",
+      "priceCents": 144999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.zotacstore.com/us/geforce-rtx-5070-ti-solid-sff-oc",
+      "scope": "U.S. online store",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "klevv1",
+      "retailerId": "microcenter",
+      "priceCents": 19999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/705545",
+      "scope": "USA advertisement",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "century850",
+      "retailerId": "microcenter",
+      "priceCents": 9999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/704890",
+      "scope": "USA advertisement",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "gt850",
+      "retailerId": "microcenter",
+      "priceCents": 8999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/704875",
+      "scope": "USA advertisement",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "frame4000",
+      "retailerId": "microcenter",
+      "priceCents": 8999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/688606",
+      "scope": "USA advertisement",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "pure3",
+      "retailerId": "microcenter",
+      "priceCents": 4199,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/704448",
+      "scope": "USA advertisement",
+      "availability": "Check retailer"
+    },
+    {
+      "componentId": "purepro3",
+      "retailerId": "microcenter",
+      "priceCents": 5999,
+      "capturedAt": "2026-10-09",
+      "sourceUrl": "https://www.microcenter.com/product/704450",
+      "scope": "USA advertisement",
+      "availability": "Check retailer"
+    }
+  ],
+  "bundles": [
+    {
+      "id": "mc7800",
+      "name": "Ryzen 7 7800X3D bundle",
+      "productId": 5007508,
+      "parts": {
+        "cpu": "7800x3d",
+        "motherboard": "b650e-max",
+        "ram": "flare32"
+      },
+      "priceCents": 74999,
+      "regularCents": 94997,
+      "tag": "X3D gaming",
+      "slug": "amd-ryzen-7-7800x3d,-asus-b650e-max-gaming-wifi-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "sourceUrl": "https://www.microcenter.com/product/5007508/amd-ryzen-7-7800x3d,-asus-b650e-max-gaming-wifi-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "retailerId": "microcenter",
+      "capturedAt": "2026-10-09",
+      "scope": "USA advertised · in-store pickup",
+      "active": true
+    },
+    {
+      "id": "mc9700",
+      "name": "Ryzen 7 9700X bundle",
+      "productId": 5007670,
+      "parts": {
+        "cpu": "9700x",
+        "motherboard": "b650-x-v2",
+        "ram": "vengeance32"
+      },
+      "priceCents": 69999,
+      "regularCents": 92997,
+      "tag": "AM5 all-rounder",
+      "slug": "amd-ryzen-7-9700x,-gigabyte-b650-gaming-x-ax-v2-am5,-corsair-vengeance-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "sourceUrl": "https://www.microcenter.com/product/5007670/amd-ryzen-7-9700x,-gigabyte-b650-gaming-x-ax-v2-am5,-corsair-vengeance-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "retailerId": "microcenter",
+      "capturedAt": "2026-10-09",
+      "scope": "USA advertised · in-store pickup",
+      "active": true
+    },
+    {
+      "id": "mc9800",
+      "name": "Ryzen 7 9800X3D bundle",
+      "productId": 5007509,
+      "parts": {
+        "cpu": "9800x3d",
+        "motherboard": "b850-pro",
+        "ram": "flare32"
+      },
+      "priceCents": 89999,
+      "regularCents": 105997,
+      "tag": "Zen 5 + X3D",
+      "slug": "amd-ryzen-7-9800x3d,-msi-b850-gaming-pro-wifi6e-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "sourceUrl": "https://www.microcenter.com/product/5007509/amd-ryzen-7-9800x3d,-msi-b850-gaming-pro-wifi6e-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "retailerId": "microcenter",
+      "capturedAt": "2026-10-09",
+      "scope": "USA advertised · in-store pickup",
+      "active": true
+    },
+    {
+      "id": "mc250",
+      "name": "Core Ultra 5 250K Plus bundle",
+      "productId": 5007546,
+      "parts": {
+        "cpu": "250k",
+        "motherboard": "b860-ds3h",
+        "ram": "ripjaws32"
+      },
+      "priceCents": 52999,
+      "regularCents": 82997,
+      "tag": "Lowest bundle price",
+      "slug": "intel-core-ultra-5-250k-plus,-gigabyte-b860-ds3h-wifi6e-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "sourceUrl": "https://www.microcenter.com/product/5007546/intel-core-ultra-5-250k-plus,-gigabyte-b860-ds3h-wifi6e-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "retailerId": "microcenter",
+      "capturedAt": "2026-10-09",
+      "scope": "USA advertised · in-store pickup",
+      "active": true
+    },
+    {
+      "id": "mc270",
+      "name": "Core Ultra 7 270K Plus bundle",
+      "productId": 5007547,
+      "parts": {
+        "cpu": "270k",
+        "motherboard": "z890-eagle",
+        "ram": "ripjaws32"
+      },
+      "priceCents": 62999,
+      "regularCents": 98997,
+      "tag": "24-core platform",
+      "slug": "intel-core-ultra-7-270k-plus,-gigabyte-z890-eagle-wifi7-plus-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "sourceUrl": "https://www.microcenter.com/product/5007547/intel-core-ultra-7-270k-plus,-gigabyte-z890-eagle-wifi7-plus-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle",
+      "retailerId": "microcenter",
+      "capturedAt": "2026-10-09",
+      "scope": "USA advertised · in-store pickup",
+      "active": true
+    }
+  ],
+  "example": {
+    "cpu": "9700x",
+    "motherboard": "b650-x-v2",
+    "ram": "vengeance32",
+    "gpu": "zotac5070",
+    "storage": "klevv1",
+    "cooler": "pure3",
+    "psu": "gt850",
+    "case": "frame4000"
+  },
+  "exampleBundle": "mc9700"
+}

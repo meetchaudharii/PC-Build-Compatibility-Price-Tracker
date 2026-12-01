@@ -1,0 +1,25 @@
+# Micro Center U.S. bundles
+
+Checked **November 23, 2026** against the [retailer’s advertisements](https://www.microcenter.com/site/content/bundle-and-save.aspx). Local pickup inventory and checkout prices vary.
+
+| Package | Platform | Bundle price | Advertised separate total | Action |
+| --- | --- | ---: | ---: | --- |
+| [Ryzen 7 7800X3D bundle](https://www.microcenter.com/product/5007508/amd-ryzen-7-7800x3d,-asus-b650e-max-gaming-wifi-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $699.99 | $1054.97 | Apply in builder |
+| [Core Ultra 5 250K Plus bundle](https://www.microcenter.com/product/5007546/intel-core-ultra-5-250k-plus,-gigabyte-b860-ds3h-wifi6e-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle) | LGA1851 | $529.99 | $909.97 | Apply in builder |
+| [Core Ultra 7 270K Plus bundle](https://www.microcenter.com/product/5007547/intel-core-ultra-7-270k-plus,-gigabyte-z890-eagle-wifi7-plus-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle) | LGA1851 | $629.99 | $1079.97 | Apply in builder |
+| [Ryzen 7 9700X + Flare X5 bundle](https://www.microcenter.com/product/5007702/amd-ryzen-7-9700x,-gigabyte-b650-gaming-x-ax-v2-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $599.99 | $989.97 | Apply in builder |
+| [AMD Ryzen 5 5500F + Gigabyte B550M DS3H AC R2](https://www.microcenter.com/product/5007674/amd-ryzen-5-5500f,-gigabyte-b550m-ds3h-ac-r2-am4,-gskill-ripjaws-v-16gb-ddr4-3200-kit,-computer-build-bundle) | AM4 | $199.99 | $334.97 | View retailer ad |
+| [AMD Ryzen 5 5600X3D + Gigabyte B550M DS3H AC R2](https://www.microcenter.com/product/5007537/amd-ryzen-5-5600x3d,-gigabyte-b550m-ds3h-ac-r2-am4,-gskill-ripjaws-v-16gb-ddr4-3200-kit,-computer-build-bundle) | AM4 | $249.99 | $444.97 | View retailer ad |
+| [AMD Ryzen 7 7700X3D + Gigabyte B650 Gaming X AX V2](https://www.microcenter.com/product/5007704/amd-ryzen-7-7700x3d,-gigabyte-b650-gaming-x-ax-v2-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $649.99 | $1019.97 | View retailer ad |
+| [AMD Ryzen 7 7800X3D + Gigabyte X870 Gaming WiFi6](https://www.microcenter.com/product/5007480/amd-ryzen-7-7800x3d,-gigabyte-x870-gaming-wifi6-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $729.99 | $1089.97 | View retailer ad |
+| [AMD Ryzen 7 9800X3D + ASUS TUF Gaming B850-E WiFi6E](https://www.microcenter.com/product/5007706/amd-ryzen-7-9800x3d,-asus-tuf-gaming-b850-e-wifi6e-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $749.99 | $1179.97 | View retailer ad |
+| [AMD Ryzen 7 9800X3D + MSI X870E-P Pro WiFi](https://www.microcenter.com/product/5007482/amd-ryzen-7-9800x3d,-msi-x870e-p-pro-wifi,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $799.99 | $1199.97 | View retailer ad |
+| [AMD Ryzen 7 9850X3D + MSI B850 Gaming Pro WiFi6E](https://www.microcenter.com/product/5007707/amd-ryzen-7-9850x3d,-msi-b850-gaming-pro-wifi6e-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $799.99 | $1159.97 | View retailer ad |
+| [AMD Ryzen 9 9950X + ASUS ProArt B850 Creator WiFi](https://www.microcenter.com/product/5007458/amd-ryzen-9-9950x,-asus-b850-creator-proart-wifi-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $899.99 | $1339.97 | View retailer ad |
+| [AMD Ryzen 9 9950X3D + Gigabyte X870 Gaming WiFi6](https://www.microcenter.com/product/5007489/amd-ryzen-9-9950x3d,-gigabyte-x870-gaming-wifi6-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $999.99 | $1349.97 | View retailer ad |
+| [Intel Core Ultra 5 250KF Plus + ASUS Prime B860M-A WiFi CSM](https://www.microcenter.com/product/5007665/intel-core-ultra-5-250kf-plus,-asus-b860m-a-prime-wifi-csm-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle) | LGA1851 | $499.99 | $904.97 | View retailer ad |
+| [Intel Core Ultra 7 270K Plus + Gigabyte Z890 AORUS Elite WiFi7 Plus](https://www.microcenter.com/product/5007592/intel-core-ultra-7-270k-plus,-gigabyte-z890-aorus-elite-wifi7-plus-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle) | LGA1851 | $679.99 | $1109.97 | View retailer ad |
+| [Intel Core Ultra 9 285K + Gigabyte Z890 AORUS Pro Ice](https://www.microcenter.com/product/5007589/intel-core-ultra-9-285k,-gigabyte-z890-aorus-pro-ice-1851,-gskill-ripjaws-s5-32gb-ddr5-6000-kit,-computer-build-bundle) | LGA1851 | $799.99 | $1369.97 | View retailer ad |
+| [AMD Ryzen 7 9700X + Gigabyte B850 Gaming X WiFi6E](https://www.microcenter.com/product/5007703/amd-ryzen-7-9700x,-gigabyte-b650-aorus-elite-ax-ice-am5,-gskill-flare-x5-series-32gb-ddr5-6000-kit,-computer-build-bundle) | AM5 | $629.99 | $1029.97 | View retailer ad |
+
+The previous 9700X/Corsair package and 9800X3D/MSI B850 package are retired. Their original parts and price dates remain in history. The new 9700X/Flare X5 bundle has its own ID so saved builds keep their selected RAM.

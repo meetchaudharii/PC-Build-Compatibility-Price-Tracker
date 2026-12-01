@@ -1,0 +1,22 @@
+{
+  "prices": [],
+  "bundles": [],
+  "stockChecks": [
+    {
+      "componentId": "b650ma-wifi",
+      "retailerId": "msi",
+      "status": "out-of-stock",
+      "checkedAt": "2026-10-19",
+      "sourceUrl": "https://us-store.msi.com/PRO-B650M-A-WIFI",
+      "detail": "Product page says Out of stock and Notify Me. Optional OEM CPU bundle prices are excluded."
+    }
+  ],
+  "retailerListings": [
+    {
+      "componentId": "b650ma-wifi",
+      "retailerId": "msi",
+      "sourceUrl": "https://us-store.msi.com/PRO-B650M-A-WIFI",
+      "checkedAt": "2026-10-19"
+    }
+  ]
+}

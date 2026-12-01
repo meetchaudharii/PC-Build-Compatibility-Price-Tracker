@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Build your next PC with real components, compatibility checks, recorded U.S. prices and Micro Center bundle savings.">
+  <meta name="theme-color" content="#0a0d12"><meta name="color-scheme" content="dark">
+  <title>PCPartHub — Build something better.</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./photo.css">
+  <link rel="stylesheet" href="./interface.css">
+  <script defer src="./config.js"></script><script defer src="./data.js"></script><script defer src="./images.js"></script><script defer src="./engine.js"></script><script defer src="./shops.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="header"><div class="shell header-top">
+    <a class="brand" href="#builder" aria-label="PCPartHub home"><img class="brand-mark" src="./assets/mark.svg" alt="" width="40" height="40">PCPart<span>Hub</span></a>
+    <span class="header-caption">YOUR BUILD. YOUR RULES.</span>
+  </div><nav class="shell nav" aria-label="Main navigation">
+    <a data-route="builder" href="#builder">PC builder</a><a data-route="products" href="#products">Browse parts</a><a data-route="deals" href="#deals">Bundle deals <span class="tiny-tag">SAVE</span></a><a data-route="prices" href="#prices">Price tracker</a>
+  </nav></header>
+  <main id="main" class="shell" tabindex="-1">
+    <section class="hero" id="hero"><div class="hero-copy"><p class="eyebrow"><span class="lime-dot"></span> THE NEXT BUILD IS YOURS</p><h1>Build something<br><span>better.</span></h1><p>Real parts. A smarter parts list. Find your fit and put your money where it matters.</p><div class="hero-actions"><a class="button primary" href="#products">Find your parts <span aria-hidden="true">↗</span></a><a class="hero-link" href="#deals">Explore bundle savings <span aria-hidden="true">→</span></a></div><div class="hero-stats"><span><strong id="catalog-count">—</strong> curated parts</span><span><strong>8</strong> component categories</span><span><strong>USA</strong> advertised deals</span></div></div><div class="hero-art"><img src="./assets/build-parts.svg" alt="Exploded view of a graphics card, processor and memory above a motherboard"><span class="art-label">SPEC IT. CHECK IT. BUILD IT.</span></div></section>
+    <div class="snapshot-notice"><span class="notice-dot"></span><p id="snapshot-label">Loading price snapshot…</p><button id="reload-data" class="text-button">Reload catalog <span aria-hidden="true">↻</span></button></div>
+    <div id="content"></div>
+    <noscript><p class="empty">Enable JavaScript to use the PC builder.</p></noscript>
+  </main>
+  <footer class="shell footer"><a href="#builder" class="brand footer-brand">PCPart<span>Hub</span></a><p>Plan with confidence. Verify with the maker.</p><button class="text-button" id="about">About & data sources</button><span class="footer-mode">DARK MODE, ALWAYS.</span></footer>
+  <dialog id="picker-dialog" aria-labelledby="picker-title"><div class="dialog-head"><div><p class="eyebrow">FIND THE RIGHT FIT</p><h2 id="picker-title">Choose a part</h2></div><button class="close" data-close aria-label="Close picker">×</button></div><div class="toolbar"><div class="search"><svg class="search-icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.7"/><path d="m15 15 4 4"/></svg><input id="picker-search" type="search" placeholder="Search parts" aria-label="Search parts"><button type="button" class="search-clear" data-clear-search="picker" aria-label="Clear picker search" hidden>×</button></div><label class="checkbox"><input id="compatible-only" type="checkbox" checked> Matching parts only</label><label class="checkbox"><input id="picker-priced-only" type="checkbox" checked> With recorded prices</label><label class="sort">Sort<select id="picker-sort"><option value="price">Price: low to high</option><option value="name">Name</option><option value="newest">Newest</option></select></label></div><p class="muted" id="picker-context" role="status"></p><div id="picker-results" class="product-grid"></div></dialog>
+  <dialog id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-head"><h2 id="detail-title">Product details</h2><button class="close" data-close aria-label="Close product details">×</button></div><div id="detail-content"></div></dialog>
+  <dialog id="photo-dialog" aria-labelledby="photo-title"><div class="dialog-head"><h2 id="photo-title">Product photo</h2><button class="close" data-close aria-label="Close product photo">×</button></div><div id="photo-content"></div></dialog>
+  <dialog id="compare-dialog" aria-labelledby="compare-title"><div class="dialog-head"><h2 id="compare-title">Compare parts</h2><button class="close" data-close aria-label="Close comparison">×</button></div><div id="compare-content"></div></dialog>
+  <dialog id="about-dialog" class="narrow" aria-labelledby="about-title"><div class="dialog-head"><h2 id="about-title">A better starting point.</h2><button class="close" data-close aria-label="Close information">×</button></div><p>PCPartHub combines recent PC hardware, a compatibility checklist and real U.S. advertised offers in one workspace.</p><p>Every product links to a primary source. Introduction years may describe a product family, as marked in its details. Only products whose verified year falls entirely within the last ten years are listed.</p><p>Prices are recorded observations, with dates and retailer links. Parts without a verified quote link to the retailer and can use a personal price. Price history grows when the backend receives new verified observations.</p><p>Micro Center bundles are advertised U.S. offers for in-store pickup. Check local availability and checkout prices. Bundles require all listed parts, allow no substitutions and have complete-bundle return conditions.</p><a class="button" href="https://www.microcenter.com/site/content/bundle-and-save.aspx" target="_blank" rel="noopener noreferrer">Micro Center bundle source ↗</a><p class="scope">Compatibility checks cover modeled connections and clearances. Review BIOS support, RAM QVL, connector counts, cooler performance and assembly clearances before buying. PCPartHub is independent of all listed manufacturers and retailers.</p><p class="muted">Project by Parth Mistry & Meet Chaudhari · CSCI 4560 · Middle Tennessee State University.</p></dialog>
+  <input id="import-file" type="file" accept=".json,application/json" hidden>
+  <div id="toast" role="status" class="toast" hidden></div>
+</body>
+</html>
