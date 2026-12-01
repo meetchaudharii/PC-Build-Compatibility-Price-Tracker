@@ -6,6 +6,9 @@ Instructor: Dr. Khem N. Poudel
 GitHub repository:
 https://github.com/meetchaudharii/PC-Build-Compatibility-Price-Tracker
 
+Live website (GitHub Pages):
+https://meetchaudharii.github.io/PC-Build-Compatibility-Price-Tracker/
+
 How to run locally:
 1. Install Node.js 24 or newer from https://nodejs.org/en/download
 2. Open PowerShell in the project folder
